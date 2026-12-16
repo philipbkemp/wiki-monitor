@@ -3,8 +3,8 @@
   "url": "https://www.f91.lu/kader-90630v4",
   "redirectUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
   "actualUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
-  "lastChecked": "2026-12-15T17:09:55.000Z",
-  "status": "UPDATED",
+  "lastChecked": "2026-12-16T10:36:47.946Z",
+  "status": "OKAY",
   "selectors": {
     "player": "a > [data-mod='roster']",
     "name": "h4",
@@ -168,36 +168,6 @@
     }
   ],
   "newPlayers": [],
-  "departedPlayers": [
-    {
-      "name": "Vin Schmit",
-      "position": "Player",
-      "number": "18"
-    },
-    {
-      "name": "Alexis Rigoulot",
-      "position": "Physiotherapist"
-    },
-    {
-      "name": "Ismaël Dumont",
-      "position": "Assistant Coach"
-    },
-    {
-      "name": "Hugo Bove",
-      "position": "Physiotherapist"
-    },
-    {
-      "name": "Claudio Englaro",
-      "position": "Goalkeeper Coach"
-    },
-    {
-      "name": "Dylan Ferreira",
-      "position": "Assistant"
-    },
-    {
-      "name": "Valentin Bove",
-      "position": "Physiotherapist"
-    }
-  ],
+  "departedPlayers": [],
   "changedPlayers": []
 }

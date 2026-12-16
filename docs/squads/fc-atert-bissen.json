@@ -3,8 +3,8 @@
   "url": "https://www.fcbissen.lu/seniors-1-271044v4",
   "redirectUrl": "https://www.fcbissen.lu/seniors-1-271044v4/groups/14737/seasons/220",
   "actualUrl": "https://www.fcbissen.lu/seniors-1-271044v4/groups/14737/seasons/220",
-  "lastChecked": "2026-12-15T17:10:01.705Z",
-  "status": "UPDATED",
+  "lastChecked": "2026-12-16T10:36:53.119Z",
+  "status": "OKAY",
   "selectors": {
     "player": "a > [data-mod='roster']",
     "name": "h4",
@@ -124,47 +124,6 @@
     }
   ],
   "newPlayers": [],
-  "departedPlayers": [
-    {
-      "name": "Zakaria LOURIZ HALHOUL",
-      "position": "Central defender",
-      "number": "5"
-    },
-    {
-      "name": "Joel RODRIGUES DA CRUZ",
-      "position": "Striker",
-      "number": "11"
-    },
-    {
-      "name": "Oscar Vicente MENDES",
-      "position": "Center forward",
-      "number": "22"
-    },
-    {
-      "name": "Kenio TEIXEIRA CABRAL",
-      "position": "Defense",
-      "number": "27"
-    },
-    {
-      "name": "Geordan DUPIRE",
-      "position": "Goalkeeper",
-      "number": "40"
-    },
-    {
-      "name": "Blessing LUMUENO",
-      "position": "Head Coach",
-      "number": "100"
-    },
-    {
-      "name": "Vincent THALAMOT",
-      "position": "Technical Director",
-      "number": "105"
-    },
-    {
-      "name": "Geovanne DOS SANTOS MARTINS",
-      "position": "Offensive midfield",
-      "number": "47"
-    }
-  ],
+  "departedPlayers": [],
   "changedPlayers": []
 }
