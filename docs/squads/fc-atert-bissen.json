@@ -33,11 +33,6 @@
       "number": "4"
     },
     {
-      "name": "Zakaria LOURIZ HALHOUL",
-      "position": "Central defender",
-      "number": "5"
-    },
-    {
       "name": "Telmo CASTANHEIRA",
       "position": "Center midfield",
       "number": "6"
@@ -56,11 +51,6 @@
       "name": "Adriel GUIMARAES SANTOS",
       "position": "Center midfield",
       "number": "10"
-    },
-    {
-      "name": "Joel RODRIGUES DA CRUZ",
-      "position": "Striker",
-      "number": "11"
     },
     {
       "name": "Eric VEIGA",
@@ -83,16 +73,6 @@
       "number": "21"
     },
     {
-      "name": "Oscar Vicente MENDES",
-      "position": "Center forward",
-      "number": "22"
-    },
-    {
-      "name": "Kenio TEIXEIRA CABRAL",
-      "position": "Defense",
-      "number": "27"
-    },
-    {
       "name": "Roman FERBER",
       "position": "Center forward",
       "number": "30"
@@ -111,11 +91,6 @@
       "name": "Toufik ZEGHDANE",
       "position": "Defensiv all-rounder",
       "number": "39"
-    },
-    {
-      "name": "Geordan DUPIRE",
-      "position": "Goalkeeper",
-      "number": "40"
     },
     {
       "name": "Lenny ALMADA Correia",
@@ -146,21 +121,6 @@
       "name": "Hélio César LOPES DA COSTA",
       "position": "Goalkeeper",
       "number": "88"
-    },
-    {
-      "name": "Blessing LUMUENO",
-      "position": "Head Coach",
-      "number": "100"
-    },
-    {
-      "name": "Vincent THALAMOT",
-      "position": "Technical Director",
-      "number": "105"
-    },
-    {
-      "name": "Geovanne DOS SANTOS MARTINS",
-      "position": "Offensive midfield",
-      "number": "47"
     }
   ],
   "newPlayers": [],

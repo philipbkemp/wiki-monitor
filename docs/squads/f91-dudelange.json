@@ -91,11 +91,6 @@
       "number": "17"
     },
     {
-      "name": "Vin Schmit",
-      "position": "Player",
-      "number": "18"
-    },
-    {
       "name": "Valentino Tallarico",
       "position": "Defense",
       "number": "20"
@@ -151,18 +146,6 @@
       "number": "77"
     },
     {
-      "name": "Alexis Rigoulot",
-      "position": "Physiotherapist"
-    },
-    {
-      "name": "Ismaël Dumont",
-      "position": "Assistant Coach"
-    },
-    {
-      "name": "Hugo Bove",
-      "position": "Physiotherapist"
-    },
-    {
       "name": "Ralph Birchem",
       "position": "Assistant"
     },
@@ -171,24 +154,12 @@
       "position": "Assistant Coach"
     },
     {
-      "name": "Claudio Englaro",
-      "position": "Goalkeeper Coach"
-    },
-    {
       "name": "Manuel Severino Santos",
       "position": "Assistant"
     },
     {
       "name": "Claudio Lombardelli",
       "position": "Head Coach"
-    },
-    {
-      "name": "Dylan Ferreira",
-      "position": "Assistant"
-    },
-    {
-      "name": "Valentin Bove",
-      "position": "Physiotherapist"
     },
     {
       "name": "Enzo Fonseca Lima",
