@@ -2,9 +2,9 @@
   "club": "Atert Bissen",
   "url": "https://www.fcbissen.lu/seniors-1-271044v4",
   "redirectUrl": "https://www.fcbissen.lu/seniors-1-271044v4/groups/14737/seasons/220",
-  "actualUrl": "https://www.fcbissen.lu/seniors-1-271044v4",
-  "lastChecked": "2026-12-18T02:51:38.593Z",
-  "status": "MIGRATION",
+  "actualUrl": "https://www.fcbissen.lu/seniors-1-271044v4/groups/14737/seasons/220",
+  "lastChecked": "2026-12-18T07:47:00.273Z",
+  "status": "OKAY",
   "selectors": {
     "player": "a > [data-mod='roster']",
     "name": "h4",

@@ -3,8 +3,8 @@
   "url": "https://www.f91.lu/kader-90630v4",
   "redirectUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
   "actualUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
-  "lastChecked": "2026-12-18T02:51:33.348Z",
-  "status": "UPDATED",
+  "lastChecked": "2026-12-18T07:46:52.491Z",
+  "status": "OKAY",
   "selectors": {
     "player": "a > [data-mod='roster']",
     "name": "h4",
@@ -163,12 +163,6 @@
     }
   ],
   "newPlayers": [],
-  "departedPlayers": [
-    {
-      "name": "Chris Stumpf",
-      "position": "Defense",
-      "number": "33"
-    }
-  ],
+  "departedPlayers": [],
   "changedPlayers": []
 }
