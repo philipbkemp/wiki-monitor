@@ -2,9 +2,9 @@
   "club": "F91 Dudelange",
   "url": "https://www.f91.lu/kader-90630v4",
   "redirectUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
-  "actualUrl": "https://www.f91.lu/kader-90630v4/groups/50/seasons/220",
-  "lastChecked": "2026-12-30T03:51:32.231Z",
-  "status": "OKAY",
+  "actualUrl": "https://www.f91.lu/kader-90630v4",
+  "lastChecked": "2027-01-01T04:12:55.309Z",
+  "status": "MIGRATION",
   "selectors": {
     "player": "a > [data-mod='roster']",
     "name": "h4",
